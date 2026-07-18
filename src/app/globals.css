@@ -1,0 +1,128 @@
+@import "tailwindcss";
+@import "highlight.js/styles/github-dark.css";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-sidebar: var(--sidebar-bg);
+  --color-sidebar-foreground: var(--sidebar-fg);
+  --color-sidebar-hover: var(--sidebar-hover);
+  
+  --color-input: var(--input-bg);
+  --color-input-foreground: var(--input-fg);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0d0d0d;
+  
+  --sidebar-bg: #f9f9f9;
+  --sidebar-fg: #2f2f2f;
+  --sidebar-hover: #ececec;
+  
+  --input-bg: #f4f4f4;
+  --input-fg: #0d0d0d;
+  
+  --primary: #10a37f;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #f4f4f4;
+  --secondary-foreground: #0d0d0d;
+  
+  --muted: #f4f4f4;
+  --muted-foreground: #676767;
+  
+  --popover: #ffffff;
+  --popover-foreground: #0d0d0d;
+  
+  --border: #e5e5e5;
+  --ring: #10a37f;
+  
+  --accent: #f4f4f4;
+  --accent-foreground: #0d0d0d;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  
+  --radius: 0.75rem;
+}
+
+.dark {
+  --background: #212121;
+  --foreground: #ececec;
+  
+  --sidebar-bg: #171717;
+  --sidebar-fg: #b4b4b4;
+  --sidebar-hover: #212121;
+  
+  --input-bg: #2f2f2f;
+  --input-fg: #ececec;
+  
+  --primary: #10a37f;
+  --primary-foreground: #ffffff;
+  
+  --secondary: #2f2f2f;
+  --secondary-foreground: #ececec;
+  
+  --muted: #2f2f2f;
+  --muted-foreground: #b4b4b4;
+  
+  --popover: #2f2f2f;
+  --popover-foreground: #ececec;
+  
+  --border: #383838;
+  --ring: #10a37f;
+  
+  --accent: #2f2f2f;
+  --accent-foreground: #ececec;
+  
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+}
+
+/* Custom scrollbars and transitions */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Custom animations */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.cursor-blink {
+  display: inline-block;
+  width: 8px;
+  height: 16px;
+  background-color: var(--foreground);
+  animation: blink 1s step-end infinite;
+  vertical-align: middle;
+  margin-left: 2px;
+}
